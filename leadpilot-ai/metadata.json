@@ -1,0 +1,6 @@
+{
+  "name": "LeadPilot AI",
+  "description": "AI-powered B2B Lead Management & CRM SaaS: automated lead scoring, next-best actions, sales pipeline, message generator, natural language CRM assistant, and real-time sales intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
